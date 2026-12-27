@@ -1,0 +1,12 @@
+{
+  "name": "discorgpt-open-source",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official DISCORGPT Open-Source Foundation for Discord Servers & Self-Healing Bots",
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^17.2.3",
+    "tweetnacl": "^1.0.3"
+  }
+}
